@@ -1,0 +1,5 @@
+{
+  "executionMode": "parallel",
+  "workers": 2,
+  "headless": true
+}
