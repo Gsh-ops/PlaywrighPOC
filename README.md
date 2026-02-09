@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Playwright Automation – UI & API Testing
 
@@ -153,3 +154,7 @@ npx playwright show-report
 ## 11. Conclusion
 
 This project fulfills the requirements by implementing Playwright-based UI and API automation, including file handling and authenticated API testing.
+=======
+# PlaywrighPOC
+Playwright UI and API testing flow
+>>>>>>> 4951a841be6ce372a1b1c051e9d18e06395a5092
